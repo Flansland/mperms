@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "time": "2020-01-01 12:00:00 UTC",
+    "root": ".",
+    "uploader": {
+      "name": "Console",
+      "uuid": "00000000-0000-0000-0000-000000000000"
+    }
+  },
+  "data": {
+    "tree": {
+      "craftbukkit": {},
+      "bukkit": {
+        "bukkit.broadcast": {
+          "bukkit.broadcast.admin": {},
+          "bukkit.broadcast.user": {}
+        },
+        "bukkit.command": {
+          "bukkit.command.help": {},
+          "bukkit.command.plugins": {},
+          "bukkit.command.reload": {},
+          "bukkit.command.version": {}
+        }
+      },
+      "mperms": {
+        "mperms.applyedits": {},
+        "mperms.bulkupdate": {},
+        "mperms.check": {},
+        "mperms.creategroup": {},
+        "mperms.createtrack": {},
+        "mperms.debug": {},
+        "mperms.deletegroup": {},
+        "mperms.deletetrack": {},
+        "mperms.editor": {},
+        "mperms.export": {},
+        "mperms.import": {},
+        "mperms.info": {},
+        "mperms.listgroups": {},
+        "mperms.listtracks": {},
+        "mperms.migration": {},
+        "mperms.reloadconfig": {},
+        "mperms.search": {},
+        "mperms.sync": {},
+        "mperms.tree": {},
+        "mperms.verbose": {},
+        "mperms.group": {
+          "mperms.group.clear": {},
+          "mperms.group.clone": {},
+          "mperms.group.editor": {},
+          "mperms.group.info": {},
+          "mperms.group.listmembers": {},
+          "mperms.group.rename": {},
+          "mperms.group.setdisplayname": {},
+          "mperms.group.setweight": {},
+          "mperms.group.showtracks": {},
+          "mperms.group.meta": {
+            "mperms.group.meta.addprefix": {},
+            "mperms.group.meta.addsuffix": {},
+            "mperms.group.meta.addtempprefix": {},
+            "mperms.group.meta.addtempsuffix": {},
+            "mperms.group.meta.clear": {},
+            "mperms.group.meta.info": {},
+            "mperms.group.meta.removeprefix": {},
+            "mperms.group.meta.removesuffix": {},
+            "mperms.group.meta.removetempprefix": {},
+            "mperms.group.meta.removetempsuffix": {},
+            "mperms.group.meta.set": {},
+            "mperms.group.meta.setprefix": {},
+            "mperms.group.meta.setsuffix": {},
+            "mperms.group.meta.settemp": {},
+            "mperms.group.meta.settempprefix": {},
+            "mperms.group.meta.settempsuffix": {},
+            "mperms.group.meta.unset": {},
+            "mperms.group.meta.unsettemp": {}
+          },
+          "mperms.group.parent": {
+            "mperms.group.parent.add": {},
+            "mperms.group.parent.addtemp": {},
+            "mperms.group.parent.clear": {},
+            "mperms.group.parent.cleartrack": {},
+            "mperms.group.parent.info": {},
+            "mperms.group.parent.remove": {},
+            "mperms.group.parent.removetemp": {},
+            "mperms.group.parent.set": {},
+            "mperms.group.parent.settrack": {}
+          },
+          "mperms.group.permission": {
+            "mperms.group.permission.check": {},
+            "mperms.group.permission.checkinherits": {},
+            "mperms.group.permission.clear": {},
+            "mperms.group.permission.info": {},
+            "mperms.group.permission.set": {},
+            "mperms.group.permission.settemp": {},
+            "mperms.group.permission.unset": {},
+            "mperms.group.permission.unsettemp": {}
+          }
+        },
+        "mperms.log": {
+          "mperms.log.grouphistory": {},
+          "mperms.log.notify": {},
+          "mperms.log.recent": {},
+          "mperms.log.search": {},
+          "mperms.log.trackhistory": {},
+          "mperms.log.userhistory": {}
+        },
+        "mperms.sponge": {
+          "mperms.sponge.option": {
+            "mperms.sponge.option.clear": {},
+            "mperms.sponge.option.info": {},
+            "mperms.sponge.option.set": {},
+            "mperms.sponge.option.unset": {}
+          },
+          "mperms.sponge.parent": {
+            "mperms.sponge.parent.add": {},
+            "mperms.sponge.parent.clear": {},
+            "mperms.sponge.parent.info": {},
+            "mperms.sponge.parent.remove": {}
+          },
+          "mperms.sponge.permission": {
+            "mperms.sponge.permission.clear": {},
+            "mperms.sponge.permission.info": {},
+            "mperms.sponge.permission.set": {}
+          }
+        },
+        "mperms.track": {
+          "mperms.track.append": {},
+          "mperms.track.clear": {},
+          "mperms.track.clone": {},
+          "mperms.track.info": {},
+          "mperms.track.insert": {},
+          "mperms.track.remove": {},
+          "mperms.track.rename": {}
+        },
+        "mperms.user": {
+          "mperms.user.clear": {},
+          "mperms.user.clone": {},
+          "mperms.user.demote": {},
+          "mperms.user.editor": {},
+          "mperms.user.info": {},
+          "mperms.user.promote": {},
+          "mperms.user.showtracks": {},
+          "mperms.user.meta": {
+            "mperms.user.meta.addprefix": {},
+            "mperms.user.meta.addsuffix": {},
+            "mperms.user.meta.addtempprefix": {},
+            "mperms.user.meta.addtempsuffix": {},
+            "mperms.user.meta.clear": {},
+            "mperms.user.meta.info": {},
+            "mperms.user.meta.removeprefix": {},
+            "mperms.user.meta.removesuffix": {},
+            "mperms.user.meta.removetempprefix": {},
+            "mperms.user.meta.removetempsuffix": {},
+            "mperms.user.meta.set": {},
+            "mperms.user.meta.setprefix": {},
+            "mperms.user.meta.setsuffix": {},
+            "mperms.user.meta.settemp": {},
+            "mperms.user.meta.settempprefix": {},
+            "mperms.user.meta.settempsuffix": {},
+            "mperms.user.meta.unset": {},
+            "mperms.user.meta.unsettemp": {}
+          },
+          "mperms.user.parent": {
+            "mperms.user.parent.add": {},
+            "mperms.user.parent.addtemp": {},
+            "mperms.user.parent.clear": {},
+            "mperms.user.parent.cleartrack": {},
+            "mperms.user.parent.info": {},
+            "mperms.user.parent.remove": {},
+            "mperms.user.parent.removetemp": {},
+            "mperms.user.parent.set": {},
+            "mperms.user.parent.settrack": {},
+            "mperms.user.parent.switchprimarygroup": {}
+          },
+          "mperms.user.permission": {
+            "mperms.user.permission.check": {},
+            "mperms.user.permission.checkinherits": {},
+            "mperms.user.permission.clear": {},
+            "mperms.user.permission.info": {},
+            "mperms.user.permission.set": {},
+            "mperms.user.permission.settemp": {},
+            "mperms.user.permission.unset": {},
+            "mperms.user.permission.unsettemp": {}
+          }
+        }
+      },
+      "minecraft": {
+        "minecraft.admin": {
+          "minecraft.admin.command_feedback": {}
+        },
+        "minecraft.command": {
+          "minecraft.command.defaultgamemode": {},
+          "minecraft.command.effect": {},
+          "minecraft.command.gamemode": {},
+          "minecraft.command.give": {},
+          "minecraft.command.help": {},
+          "minecraft.command.kick": {},
+          "minecraft.command.kill": {},
+          "minecraft.command.list": {},
+          "minecraft.command.me": {},
+          "minecraft.command.msg": {},
+          "minecraft.command.say": {},
+          "minecraft.command.seed": {},
+          "minecraft.command.selector": {},
+          "minecraft.command.stop": {},
+          "minecraft.command.teleport": {},
+          "minecraft.command.toggledownfall": {},
+          "minecraft.command.trigger": {},
+          "minecraft.command.xp": {}
+        },
+        "minecraft.debugstick": {
+          "minecraft.debugstick.always": {}
+        },
+        "minecraft.nbt": {
+          "minecraft.nbt.copy": {},
+          "minecraft.nbt.place": {}
+        }
+      }
+    }
+  }
+}
